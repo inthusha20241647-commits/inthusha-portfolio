@@ -1,6 +1,7 @@
 # Inthusha Raveendran — Software Engineering Portfolio
 
-![Live Portfolio](https://inthusha20241647-commits-inthusha-p-rose.vercel.app/)
+## Live Portfolio
+[![Visit Live Portfolio](https://img.shields.io/badge/Live_Site-Visit_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://inthusha20241647-commits-inthusha-p-rose.vercel.app/)
 
 Personal software engineering portfolio showcasing full-stack web applications, thread-safe RESTful APIs, and AI-integrated workflows. Built for a clean, typography-focused reading experience with a direct resume download.
 
